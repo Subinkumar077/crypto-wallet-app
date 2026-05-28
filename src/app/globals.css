@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-base: #0a0a0b;
+  --bg-surface: #111113;
+  --bg-elevated: #1a1a1f;
+  --bg-inset: #070709;
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.18);
+
+  --text-primary: #f0f0f2;
+  --text-secondary: #8a8a9a;
+  --text-muted: #4a4a5a;
+  --text-code: #c8d0e0;
+
+  --accent-sol: #9945ff;
+  --accent-eth: #627eea;
+  --accent-green: #00d68f;
+  --accent-amber: #f5a623;
+  --accent-red: #ff4455;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--bg-base);
+  color: var(--text-primary);
+}
+
+body {
+  font-kerning: normal;
+  text-rendering: geometricPrecision;
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+::selection {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.mnemonic-blur {
+  filter: blur(6px);
+}
+
+.mnemonic-transition {
+  transition: filter 300ms ease-out, opacity 200ms ease-out;
+}
+
+.wallet-row-hover {
+  transition: background 120ms ease, border-color 120ms ease;
+}
+
+.wallet-row-hover:hover {
+  background: var(--bg-elevated);
+  border-color: var(--border-default);
+}
+
+.glow-sol {
+  box-shadow: 0 0 20px rgba(153, 69, 255, 0.15);
+}
+
+.glow-eth {
+  box-shadow: 0 0 20px rgba(98, 126, 234, 0.15);
+}
+
+.font-display {
+  font-family: var(--font-ibm-plex-mono), ui-monospace, monospace;
+}
+
+.font-code {
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
